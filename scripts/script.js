@@ -1,5 +1,5 @@
 // Function to show or hide FAQ answers 
-function tooggleAnswer(answerId) {
+function toggleAnswer(answerId) {
     const answer = document.getElementById(answerId);
 
     if (answer.style.display === "none") {
@@ -10,7 +10,7 @@ function tooggleAnswer(answerId) {
 }
 
 // Function to open and close the hamburger menu
-funtion toggleMenu() {
+function toggleMenu() {
   const nav = document.querySelector("nav ul");
   nav.classList.toggle("show-menu");
 }
