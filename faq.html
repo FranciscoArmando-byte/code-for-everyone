@@ -23,6 +23,8 @@
       </header>
 
       <nav>
+          <button class="menu-icon" onclick="toggleMenu()">&9776;</button>
+          
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
@@ -46,33 +48,33 @@
           <h2>Questions and Answers</h2>
 
           <div class="faq-item">
-            <h3>Are the courses completly free?</h3>
-            <p>Yes. All courses offered by Code For Everyone are completely free.</p>
+            <h3 onclick="toggleAnswer('answer1')">Are the courses completly free?</h3>
+            <p id="answer1" style="display: none;">Yes. All courses offered by Code For Everyone are completely free.</p>
           </div>
 
           <div class="faq-item">
-            <h3>Do I need programming experience?</h3>
-            <p>No. Our courses are designed for beginners, so no previous programming experience is required.</p>
+            <h3 onclick="toggleAnswer('answer2')">Do I need programming experience?</h3>
+            <p id="answer2" style="display: none;">No. Our courses are designed for beginners, so no previous programming experience is required.</p>
           </div>
 
           <div class="faq-item">
-            <h3>How do I register for a course?</h3>
-            <p>You can register by completing the form on our Registration page.</p>
+            <h3 onclick="toggleAnswer('answer3)">How do I register for a course?</h3>
+            <p id="answer3" style="display: none;">You can register by completing the form on our Registration page.</p>
           </div>
 
           <div class="faq-item">
-            <h3>What programming courses are available?</h3>
-            <p>We currently offer HTML, CSS, Python, JavaScript, Java and SQL courses.</p>
+            <h3 onclick="toggleAnswer('answer4)">What programming courses are available?</h3>
+            <p id="answer4" style="display: none;">We currently offer HTML, CSS, Python, JavaScript, Java and SQL courses.</p>
           </div>
 
           <div class="faq-item">
-            <h3>How long is each class?</h3>
-            <p>Each class is approximately one hour long.</p>
+            <h3 onclick="toggleAnswer('answer5)">How long is each class?</h3>
+            <p id="answer5" style="display: none;">Each class is approximately one hour long.</p>
           </div>
 
           <div class="faq-item">
-            <h3>Where can I find the class schedule?</h3>
-            <p>You can find the days and times for each course on our Schedule page.</p>
+            <h3 onclick="toggleAnswer('answer6)">Where can I find the class schedule?</h3>
+            <p id="answer6" style="display: none;">You can find the days and times for each course on our Schedule page.</p>
           </div>
         </section>
       </main>
